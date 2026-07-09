@@ -1,0 +1,17 @@
+name: segmentacao-clientes
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pandas>=2.2
+  - numpy>=1.26
+  - scikit-learn>=1.5
+  - matplotlib>=3.9
+  - seaborn>=0.13
+  - plotly>=5.18
+  - streamlit>=1.37
+  - joblib>=1.4
+  - jupyterlab>=4.0
+  - pip
+  - pip:
+      - ydata-profiling>=4.10

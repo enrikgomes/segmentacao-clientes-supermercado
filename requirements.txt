@@ -1,0 +1,13 @@
+# App Streamlit (home.py)
+streamlit>=1.37
+pandas>=2.2
+plotly>=5.18
+scikit-learn>=1.5
+
+# Notebooks (EDA + pipelines)
+numpy>=1.26
+matplotlib>=3.9
+seaborn>=0.13
+joblib>=1.4
+ydata-profiling>=4.10
+jupyterlab>=4.0
